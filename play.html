@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>抖音 - 珂姬与科技</title>
+<style>
+  body { margin: 0; background: #111; color: #eee; font-family: sans-serif; }
+  main { max-width: 960px; margin: 0 auto; padding: 16px; }
+  video { width: 100%; max-height: 80vh; background: #000; }
+  h1 { font-size: 18px; line-height: 1.5; }
+  a { color: #8ab4f8; }
+</style>
+</head>
+<body>
+<main>
+  <h1 id="title">加载中…</h1>
+  <video id="player" controls playsinline preload="metadata"></video>
+  <p><a id="origin" href="#" target="_blank" rel="noopener">在抖音打开原视频</a></p>
+</main>
+<script>
+const VIDEOS = {
+  "7718661728866700559": {
+    "title": "原谅我的文案功底不足以描述他的经历！ #钱学森",
+    "src": "https://aweme.snssdk.com/aweme/v1/playwm/?line=0&logo_name=aweme_diversion_search&ratio=720p&video_id=v0200fg10000dcf2k27og65htg61vh7g",
+    "origin": "https://www.douyin.com/video/7718661728866700559"
+  },
+  "7714582518938307867": {
+    "title": "18分钟带你了解人类打开原子大门的大事件！ #居里夫人",
+    "src": "https://aweme.snssdk.com/aweme/v1/playwm/?line=0&logo_name=aweme_diversion_search&ratio=720p&video_id=v0200fg10000dc7r2ffog65rdthec6lg",
+    "origin": "https://www.douyin.com/video/7714582518938307867"
+  },
+  "7710128738347797810": {
+    "title": "130年前他这个发现改变了全世界！ #伦琴",
+    "src": "https://aweme.snssdk.com/aweme/v1/playwm/?line=0&logo_name=aweme_diversion_search&ratio=720p&video_id=v0d00fg10000dc1sq0nog65sl6agpf90",
+    "origin": "https://www.douyin.com/video/7710128738347797810"
+  }
+};
+const id = new URLSearchParams(location.search).get("id");
+const v = VIDEOS[id] || VIDEOS["7710128738347797810"];
+document.title = v.title;
+document.getElementById("title").textContent = v.title;
+const player = document.getElementById("player");
+player.src = v.src;
+document.getElementById("origin").href = v.origin;
+</script>
+</body>
+</html>
