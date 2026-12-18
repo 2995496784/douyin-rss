@@ -21,27 +21,26 @@
 <script>
 const VIDEOS = {
   "7718661728866700559": {
-    "title": "原谅我的文案功底不足以描述他的经历！ #钱学森",
+    "title": "原谅我的文案功底不足以描述他的经历！ #钱学森 #钱学森这三个字的含金量 #两弹一星 #原子弹 #火箭",
     "src": "https://aweme.snssdk.com/aweme/v1/playwm/?line=0&logo_name=aweme_diversion_search&ratio=720p&video_id=v0200fg10000dcf2k27og65htg61vh7g",
     "origin": "https://www.douyin.com/video/7718661728866700559"
   },
   "7714582518938307867": {
-    "title": "18分钟带你了解人类打开原子大门的大事件！ #居里夫人",
+    "title": "18分钟带你了解人类打开原子大门的大事件！ #居里夫人 #镭 #原子核 #放射性",
     "src": "https://aweme.snssdk.com/aweme/v1/playwm/?line=0&logo_name=aweme_diversion_search&ratio=720p&video_id=v0200fg10000dc7r2ffog65rdthec6lg",
     "origin": "https://www.douyin.com/video/7714582518938307867"
   },
   "7710128738347797810": {
-    "title": "130年前他这个发现改变了全世界！ #伦琴",
+    "title": "130年前他这个发现改变了全世界！ #vibe知识大赏 #X射线 #X光机 #伦琴 #科普知识",
     "src": "https://aweme.snssdk.com/aweme/v1/playwm/?line=0&logo_name=aweme_diversion_search&ratio=720p&video_id=v0d00fg10000dc1sq0nog65sl6agpf90",
     "origin": "https://www.douyin.com/video/7710128738347797810"
   }
 };
 const id = new URLSearchParams(location.search).get("id");
-const v = VIDEOS[id] || VIDEOS["7710128738347797810"];
+const v = VIDEOS[id] || Object.values(VIDEOS)[0];
 document.title = v.title;
 document.getElementById("title").textContent = v.title;
-const player = document.getElementById("player");
-player.src = v.src;
+document.getElementById("player").src = v.src;
 document.getElementById("origin").href = v.origin;
 </script>
 </body>
