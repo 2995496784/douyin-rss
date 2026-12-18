@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:media="http://search.yahoo.com/mrss/">
+  <channel>
+    <title>抖音RSS播放测试</title>
+    <link>https://2995496784.github.io/douyin-rss/</link>
+    <description>测试 Inoreader 对不同视频写法的支持</description>
+    <language>zh-CN</language>
+    <item>
+      <title>测试1 video标签src属性</title>
+      <link>https://www.douyin.com/video/7710128738347797810</link>
+      <guid isPermaLink="false">douyin-test-1</guid>
+      <pubDate>Fri, 18 Dec 2026 14:34:44 +0800</pubDate>
+      <description>测试1 video标签src属性</description>
+      <content:encoded><![CDATA[<video controls preload="metadata" src="https://aweme.snssdk.com/aweme/v1/playwm/?line=0&amp;logo_name=aweme_diversion_search&amp;ratio=720p&amp;video_id=v0d00fg10000dc1sq0nog65sl6agpf90"></video>]]></content:encoded>
+      
+    </item>
+    <item>
+      <title>测试2 video加source子标签</title>
+      <link>https://www.douyin.com/video/7710128738347797810</link>
+      <guid isPermaLink="false">douyin-test-2</guid>
+      <pubDate>Fri, 18 Dec 2026 14:33:44 +0800</pubDate>
+      <description>测试2 video加source子标签</description>
+      <content:encoded><![CDATA[<video controls preload="metadata" width="720" height="405"><source src="https://aweme.snssdk.com/aweme/v1/playwm/?line=0&amp;logo_name=aweme_diversion_search&amp;ratio=720p&amp;video_id=v0d00fg10000dc1sq0nog65sl6agpf90" type="video/mp4"></video>]]></content:encoded>
+      
+    </item>
+    <item>
+      <title>测试3 iframe嵌入抖音页</title>
+      <link>https://www.douyin.com/video/7710128738347797810</link>
+      <guid isPermaLink="false">douyin-test-3</guid>
+      <pubDate>Fri, 18 Dec 2026 14:32:44 +0800</pubDate>
+      <description>测试3 iframe嵌入抖音页</description>
+      <content:encoded><![CDATA[<iframe src="https://www.douyin.com/video/7710128738347797810" width="720" height="405" frameborder="0" allowfullscreen></iframe>]]></content:encoded>
+      
+    </item>
+    <item>
+      <title>测试4 封面图链接到视频</title>
+      <link>https://www.douyin.com/video/7710128738347797810</link>
+      <guid isPermaLink="false">douyin-test-4</guid>
+      <pubDate>Fri, 18 Dec 2026 14:31:44 +0800</pubDate>
+      <description>测试4 封面图链接到视频</description>
+      <content:encoded><![CDATA[<a href="https://aweme.snssdk.com/aweme/v1/playwm/?line=0&amp;logo_name=aweme_diversion_search&amp;ratio=720p&amp;video_id=v0d00fg10000dc1sq0nog65sl6agpf90"><img src="https://p5-ex-gddgtc-sign.douyinpic.com/tos-cn-i-dy/02cf2244b04541fe848b5c3295550aac~tplv-dy-resize-walign-adapt-aq:540:q75.webp?lk3s=138a59ce&amp;x-expires=1798783200&amp;x-signature=xhskwUtu%2BlcVRw%2FG3WSH%2BZNqXcY%3D&amp;from=327834062&amp;s=PackSourceEnum_DOUYIN_REFLOW&amp;se=false&amp;sc=cover&amp;biz_tag=aweme_video&amp;l=202612181417007C14AB5C18D515E2261D" alt="点击播放"></a>]]></content:encoded>
+      
+    </item>
+    <item>
+      <title>测试5 只有附件enclosure</title>
+      <link>https://www.douyin.com/video/7710128738347797810</link>
+      <guid isPermaLink="false">douyin-test-5</guid>
+      <pubDate>Fri, 18 Dec 2026 14:30:44 +0800</pubDate>
+      <description>测试5 只有附件enclosure</description>
+      <content:encoded><![CDATA[附件测试]]></content:encoded>
+      <enclosure url="https://aweme.snssdk.com/aweme/v1/playwm/?line=0&amp;logo_name=aweme_diversion_search&amp;ratio=720p&amp;video_id=v0d00fg10000dc1sq0nog65sl6agpf90" length="50750120" type="video/mp4" />
+    </item>
+    <item>
+      <title>测试6 media标签</title>
+      <link>https://www.douyin.com/video/7710128738347797810</link>
+      <guid isPermaLink="false">douyin-test-6</guid>
+      <pubDate>Fri, 18 Dec 2026 14:29:44 +0800</pubDate>
+      <description>测试6 media标签</description>
+      <content:encoded><![CDATA[media测试]]></content:encoded>
+      <media:content url="https://aweme.snssdk.com/aweme/v1/playwm/?line=0&amp;logo_name=aweme_diversion_search&amp;ratio=720p&amp;video_id=v0d00fg10000dc1sq0nog65sl6agpf90" type="video/mp4" medium="video"><media:player url="https://www.douyin.com/video/7710128738347797810" /></media:content>
+    </item>
+  </channel>
+</rss>
